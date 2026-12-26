@@ -1,0 +1,1 @@
+Application de gestion de tickets développée avec Flutter (Dart) et Django. Elle permet de centraliser les demandes, de suivre les incidents, de gérer leur traitement et de faciliter les échanges entre utilisateurs et équipes de support.
